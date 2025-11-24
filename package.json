@@ -29,7 +29,7 @@
 		"@vitest/coverage-v8": "^4.0.8",
 		"@vitest/ui": "^4.0.8",
 		"husky": "^9.1.7",
-		"lint-staged": "^16.2.6",
+		"lint-staged": "^16.2.7",
 		"tsx": "^4",
 		"typescript": "^5",
 		"vitest": "^4.0.8"
